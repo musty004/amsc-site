@@ -68,7 +68,7 @@ def main():
         ("blog.html", "Blog", "Islamic reminders, community news, event reports and learning resources from the AFIT Muslim Students’ Community.", Dd.BLOG, None, "", False),
         ("contact.html", "Contact", "Email AMSC at " + D.EMAIL + ", join the WhatsApp Community, follow us on Instagram and Facebook, or find the right officer.", Dd.CONTACT, None, "", False),
         ("join.html", "Join AMSC", "Register with the AFIT Muslim Students’ Community to become a member and be added to the AMSC WhatsApp Community. Also: semester dues and volunteering.", A.JOIN, "", "", False),
-        ("academics.html", "Academics", "Weekend tutorials, the past question bank, scholarships, attestation letters and exam-season support from AMSC.", B.ACADEMICS, "", "", False),
+        ("academics.html", "Academics", "Weekend tutorials, the Mentorship Programme for freshers and 200 level, the past question bank, scholarships, attestation letters and exam-season support from AMSC.", B.ACADEMICS, "", "", False),
         ("salah.html", "Prayer times", "Today’s prayer times for Kaduna, jama’ah times at the AFIT Mosque and where to pray on campus.", B.SALAH, "", "", False),
         ("sisters.html", "Sisters", "The sisters’ wing of AMSC: the Sisters Circle, the online Ta’alim, World Hijab Day, welfare and leadership.", C.SISTERS, "", "", False),
         ("amanah.html", "Amanah Desk", "The AMSC Amanah Desk: the lost-and-found of the AFIT Muslim Students’ Community. Report a lost or found item, join the group or chat with the officer.", E.AMANAH, "", "", False),

@@ -569,9 +569,6 @@
    }
   ]
  },
- "logo-mark": {
-  "ratio": 1
- },
  "flyer-islamiyyah": {
   "ratio": 1.25,
   "sizes": [
@@ -601,5 +598,23 @@
     "file": "flyer-dues-900.webp"
    }
   ]
+ },
+ "flyer-mentorship": {
+  "ratio": 1.2437694704049844,
+  "sizes": [
+   {
+    "w": 480,
+    "h": 597,
+    "file": "flyer-mentorship-480.webp"
+   },
+   {
+    "w": 900,
+    "h": 1119,
+    "file": "flyer-mentorship-900.webp"
+   }
+  ]
+ },
+ "logo-mark": {
+  "ratio": 1
  }
 }

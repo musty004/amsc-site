@@ -36,6 +36,10 @@ FORMSPREE_CONTACT = "https://formspree.io/f/myeepzbb"   # contact form and volun
 FORMSPREE_ALUMNI = "https://formspree.io/f/xdeedkpz"    # AMAN alumni register
 # Carried over from the previous version of the site (not in the 2026 brief).
 WA_LINE = "https://wa.me/2349027597106"
+# Academics team WhatsApp: tutor volunteers, tutorial requests and past question papers go here
+ACADEMICS_WA = "07080369164"
+# Mentorship Programme for freshers and 200 level students (Google Form)
+MENTORSHIP_FORM = "https://forms.gle/5ZXX8NSYYYSikndf9"
 WA_LINE_DISPLAY = "+234 902 759 7106"
 # Substack: the publication does not exist yet. Leave this as None until the
 # official URL is confirmed; the site shows "Coming soon" while it is None.
@@ -48,7 +52,7 @@ DUES = "https://selar.com/u2vg771111"   # online card payment for dues and the w
 DUES_ACCOUNT_NUMBER = "2089476204"
 DUES_ACCOUNT_NAME = "Abdullahi Abdulrahman"
 DUES_BANK = "Kuda MFB"
-DUES_AMOUNT = "&#8358;1,000 and above"
+DUES_AMOUNT = "&#8358;2,000 and above"   # shown on the Give, Join and Contact pages
 PQ = "https://drive.google.com/drive/folders/1fb8-RHPktAcA3E0Pl-qYUzApFLa60jUP"
 ALBUM_MUSABAQAH = "https://photos.app.goo.gl/in1m5R4zdyLntKKWA"
 # Freshers' Orientation 2025/1447 photo album
@@ -93,7 +97,7 @@ BROTHERS = [
     ("Ganiyu Mubarak Ademola", "Chemistry", "400L", "Naibul Ameer", "09078721068", "lead"),
     ("Haruna Muhammad Sufyan", "Automotive Engineering", "500L", "Gen Secretary I", "08085877295", "sec"),
     ("Omeiza AbdulMugni Sha’aban", "Electrical and Electronics Engineering", "400L", "Mudeer", "09112654472", "lead"),
-    ("Musa Abdulrazaq", "Aerospace Engineering", "400L", "Asst. Gen Secretary I", "07015854245", "sec"),
+    ("Musa Abdulrazaq", "Aerospace Engineering", "400L", "Asst. Gen Secretary I", "09114320307", "sec"),
     ("Sulaiman Abdullah", "Automotive Engineering", "400L", "Da’wah Coordinator", "08030523205", "dawah"),
     ("Abdullah Abubakar Muhydeen", "Electrical and Electronics Engineering", "300L", "Asst. Da’wah Coordinator", "09036842089", "dawah"),
     ("Adeniyi Habibrahman Adejare", "Mechatronics Engineering", "500L", "Chief Organizer I", "07034330833", "org"),

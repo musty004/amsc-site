@@ -600,7 +600,7 @@ CONTACT = pagehead("Contact",
     <div class="mt-m">
       <details class="faq"><summary>What does AMSC stand for?</summary><p>The AFIT Muslim Students&rsquo; Community: the body serving Muslim students at the Air Force Institute of Technology, Kaduna.</p></details>
       <details class="faq"><summary>Who can join?</summary><p>Every Muslim student of the Institute, at any level and in any department. The IDIT training cohorts are also open to people outside AFIT.</p></details>
-      <details class="faq"><summary>How do I pay my dues?</summary><p>By bank transfer to the account on the <a href="give.html#dues">Give</a> page, or online with a card through the payment link on the same page. Dues are &#8358;1,000 and above per semester.</p></details>
+      <details class="faq"><summary>How do I pay my dues?</summary><p>By bank transfer to the account on the <a href="give.html#dues">Give</a> page, or online with a card through the payment link on the same page. Dues are {D.DUES_AMOUNT} per semester.</p></details>
       <details class="faq"><summary>Can I get a letter of attestation for a scholarship?</summary><p>Yes. Email the General Secretaries at {D.EMAIL} with your name, department, level and the scholarship, and allow a few days.</p></details>
       <details class="faq"><summary>How do I invite AMSC to an event or propose a partnership?</summary><p>Email {D.EMAIL}, addressed to the Ameer. Programmes involving external guests go through Institute clearance, so allow time.</p></details>
     </div>

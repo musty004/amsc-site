@@ -437,7 +437,7 @@ JOIN = pagehead("Join AMSC",
   <div class="wrap split">
     <div>
       <h2>Semester dues</h2>
-      <p>Dues are <strong>&#8358;1,000 and above</strong> per semester, paid by bank transfer to
+      <p>Dues are <strong>{D.DUES_AMOUNT}</strong> per semester, paid by bank transfer to
       {D.DUES_ACCOUNT_NUMBER} ({D.DUES_ACCOUNT_NAME}, {D.DUES_BANK}). They pay for Islamiyyah
       materials, tutorial venues and printing, and events like the Musabaqah. You can also pay
       online with a card.</p>

@@ -4,7 +4,7 @@ from shell import icon, img, pill, ext, band, pagehead, mail_link
 
 # ================================================================== ACADEMICS
 ACADEMICS = pagehead("Academics",
-  "Tutorials, past questions, scholarship notices and exam support, run by the academics team "
+  "Tutorials, mentorship, past questions, scholarship notices and exam support, run by the academics team "
   "for every level. Fostering academic excellence in Muslim students.") + f'''
 <section class="section">
   <div class="wrap split split--sidebar">
@@ -32,13 +32,19 @@ ACADEMICS = pagehead("Academics",
         {icon("cap")}
         <h3>Tutor a course</h3>
         <p>Scored well in a course? Teach it to the level below you: one course, one session a week.</p>
-        <div class="card__foot"><a class="link" href="join.html#volunteer">Volunteer as a tutor</a></div>
+        <div class="card__foot">{ext(D.wa(D.ACADEMICS_WA, "Assalamu alaykum, I would like to volunteer as a tutor. Course: "), "Volunteer as a tutor", "link")}</div>
       </div>
       <div class="card">
         {icon("calendar")}
         <h3>Ask for a tutorial</h3>
         <p>If a difficult course has no tutorial, tell us. When five students ask, we find a tutor.</p>
-        <div class="card__foot">{ext(D.wa_text("Assalamu alaykum, we need a tutorial for: "), "Request a tutorial", "link")}</div>
+        <div class="card__foot">{ext(D.wa(D.ACADEMICS_WA, "Assalamu alaykum, we need a tutorial for: "), "Request a tutorial", "link")}</div>
+      </div>
+      <div class="card">
+        {icon("compass")}
+        <h3>Mentorship Programme</h3>
+        <p>Freshers and 200 level students: get a mentor who checks in with you every week.</p>
+        <div class="card__foot"><a class="link" href="#mentorship">How it works</a></div>
       </div>
       <div class="card card--yellow">
         {icon("book")}
@@ -47,6 +53,32 @@ ACADEMICS = pagehead("Academics",
         <div class="card__foot"><a class="link" href="#pdfnest">See what you get</a></div>
       </div>
     </aside>
+  </div>
+</section>
+
+<section class="section section--mist" id="mentorship">
+  <div class="wrap split split--sidebar">
+    <div>
+      <p class="kicker">{pill("Registration open")} For freshers and 200 level students</p>
+      <h2>Mentorship Programme</h2>
+      <p class="lede">Starting university, or moving into 200 level, can feel like finding your way
+      without a map. The academics team is bringing the Mentorship Programme back so that no one has
+      to find it alone.</p>
+      <ul class="meta">
+        <li>{icon("users")}A mentor who has walked the path before you</li>
+        <li>{icon("check")}Weekly check-ins on your progress, so you are never left to struggle alone</li>
+        <li>{icon("book")}Guidance on study habits, courses and making the most of your session</li>
+        <li>{icon("calendar")}Support that runs through the whole session, not just a few weeks</li>
+      </ul>
+      <p>You do not have to wait until things get hard to ask for help. A mentor saves you from
+      mistakes others have already made. Know a fresher or a 200 level student who needs this? Send
+      them this page.</p>
+      <div class="actions">
+        {ext(D.MENTORSHIP_FORM, "Register for mentorship", "btn btn--blue")}
+      </div>
+      <p class="note">Opens a short Google Form. You can also scan the QR code on the flyer.</p>
+    </div>
+    <figure class="framed islamiyyah-flyer">{img("flyer-mentorship", "The AMSC presents the Mentorship Programme for freshers and 200 level students. Register at forms.gle/5ZXX8NSYYYSikndf9 or scan the QR code.", "(min-width: 960px) 400px, 92vw")}</figure>
   </div>
 </section>
 
@@ -97,7 +129,7 @@ ACADEMICS = pagehead("Academics",
       <p>Typed or scanned are both fine. Name each file with the course code, session and semester,
       for example <em>GET209_2025-26_Rain.pdf</em>, and send it to the academics team.</p>
       <div class="card__foot actions">
-        {ext(D.wa_text("Assalamu alaykum, I have past questions to contribute."), "Send on WhatsApp", "link")}
+        {ext(D.wa(D.ACADEMICS_WA, "Assalamu alaykum, I have past questions to contribute."), "Send on WhatsApp", "link")}
         <a class="link" href="mailto:{D.EMAIL}?subject=Past%20questions">Send by email</a>
       </div>
     </div>
